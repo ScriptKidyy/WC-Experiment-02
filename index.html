@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Book Store</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Cambria, sans-serif;
+        background: url('https://img.freepik.com/free-photo/magic-book-fantasy-nature-landscape_123827-23361.jpg') no-repeat center center/cover;
+        color: white;
+    }
+
+    h1 {
+        color: cyan;
+        text-align: left;
+        margin: 20px;
+    }
+
+    p {
+        margin-left: 20px;
+        color: lightcyan;
+    }
+
+    .form-container {
+        background-color: rgba(0, 0, 0, 0.6);
+        width: 250px;
+        padding: 20px;
+        border-radius: 10px;
+        margin: 100px auto;
+        text-align: left;
+    }
+
+    label {
+        color: cyan;
+        font-weight: bold;
+    }
+
+    input[type="text"], input[type="email"] {
+        width: 100%;
+        padding: 5px;
+        margin: 5px 0 10px 0;
+        border: none;
+        border-radius: 4px;
+    }
+
+    input[type="submit"] {
+        background-color: cyan;
+        color: black;
+        border: none;
+        padding: 7px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #00bcd4;
+    }
+</style>
+</head>
+<body>
+    <h1>Welcome to the Online Book Store</h1>
+    <p>Find New Books / Latest edition of books Here!</p>
+
+    <div class="form-container">
+        <form action="books.html">
+            <label for="fname">First Name:</label><br>
+            <input type="text" id="fname" name="fname" required><br>
+
+            <label for="lname">Last Name:</label><br>
+            <input type="text" id="lname" name="lname" required><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>
